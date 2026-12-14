@@ -345,6 +345,7 @@ Your first serious enterprise customer will send a security questionnaire. Havin
 - [Deel](https://www.deel.com/) - Hire employees and contractors internationally without opening entities.
 - [Remote](https://remote.com/) - Employer of record, payroll and benefits across many countries.
 - [Rippling](https://www.rippling.com/) - HR, IT and finance in one system, including device provisioning.
+- [BestEOR.co](https://besteor.co/) - Independent Employer of Record (EOR) and global payroll cost comparison across 139 countries and 63 providers, with primary-source statutory employer contribution rates and entity-vs-EOR break-even calculators.
 - [Gusto](https://gusto.com/) - Payroll and benefits for US teams.
 - [Ashby](https://www.ashbyhq.com/) - Applicant tracking with analytics that show where your funnel leaks.
 - [Wellfound](https://wellfound.com/) - Startup jobs and candidate sourcing, formerly AngelList Talent.
